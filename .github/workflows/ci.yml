@@ -46,7 +46,7 @@ jobs:
         - name: Check out code
           uses: actions/checkout@v2
         - name: Install kubectl
-          uses: azure/setup-kubectl@v1
+          uses: azure/setup-kubectl@v3
           with:
             version: ${{ matrix.kubernetes }}
         - name: Create kind cluster
@@ -100,7 +100,7 @@ jobs:
         - name: Check out code
           uses: actions/checkout@v2
         - name: Install kubectl
-          uses: azure/setup-kubectl@v1
+          uses: azure/setup-kubectl@v3
           with:
             version: ${{ matrix.kubernetes }}
         - name: Create kind cluster
